@@ -1,0 +1,11 @@
+{
+  "name": "newsclip-link-canonicalizer",
+  "version": "0.1.0",
+  "description": "Canonicalize and dedupe URLs (remove tracking params, normalize).",
+  "main": "index.js",
+  "type": "commonjs",
+  "license": "MIT",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
